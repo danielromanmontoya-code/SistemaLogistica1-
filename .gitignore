@@ -1,0 +1,20 @@
+# Compiled Java classes
+*.class
+
+# Maven target directory
+target/
+
+# IDE
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled output directories
+demo/com/
